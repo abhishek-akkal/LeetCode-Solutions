@@ -1,7 +1,3 @@
-/**
- * @param {number[][]} matrix
- * @return {void} Do not return anything, modify matrix in-place instead.
- */
 var setZeroes = function(matrix) {
     const m = matrix.length;
     const n = matrix[0].length;
