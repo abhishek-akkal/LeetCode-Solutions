@@ -1,7 +1,3 @@
-/**
- * @param {string} s
- * @return {boolean}
- */
 var checkValidString = function(s) {
     let minOpen = 0;
     let maxOpen = 0;
