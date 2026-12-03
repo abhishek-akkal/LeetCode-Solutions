@@ -72,7 +72,7 @@
 
 <ul>
 	<li data-end="790" data-start="726">
-	<p data-end="790" data-start="728">Node 3 is offline, so any path passing through 3 is invalid.</p>
+	<p data-end="790" data-start="728">Node 3 is offline, so any path passing through 3 is invalid</p>
 	</li>
 	<li data-end="1231" data-start="791">
 	<p data-end="837" data-start="793">Consider the remaining routes from 0 to 4:</p>
