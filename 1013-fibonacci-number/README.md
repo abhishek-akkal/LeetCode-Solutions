@@ -5,7 +5,7 @@ F(0) = 0, F(1) = 1
 F(n) = F(n - 1) + F(n - 2), for n &gt; 1.
 </pre>
 
-<p>Given <code>n</code>, calculate <code>F(n)</code>.</p>
+<p>Given <code>n</code>, calculate <code>F(n)</code></p>
 
 <p>&nbsp;</p>
 <p><strong class="example">Example 1:</strong></p>
@@ -13,7 +13,7 @@ F(n) = F(n - 1) + F(n - 2), for n &gt; 1.
 <pre>
 <strong>Input:</strong> n = 2
 <strong>Output:</strong> 1
-<strong>Explanation:</strong> F(2) = F(1) + F(0) = 1 + 0 = 1.
+<strong>Explanation:</strong> F(2) = F(1) + F(0) = 1 + 0 = 1
 </pre>
 
 <p><strong class="example">Example 2:</strong></p>
