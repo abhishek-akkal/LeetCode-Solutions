@@ -27,4 +27,4 @@ Since 2 has only one digit, return it.
 </ul>
 
 <p>&nbsp;</p>
-<p><strong>Follow up:</strong> Could you do it without any loop/recursion in <code>O(1)</code> runtime?</p>
+<p><strong>Follow up:</strong> Could you do it without any loop/recursion in <code>O(1)</code> runtime</p>
