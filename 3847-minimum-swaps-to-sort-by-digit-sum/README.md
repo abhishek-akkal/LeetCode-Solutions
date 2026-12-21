@@ -49,7 +49,7 @@
 <ul>
 	<li>Compute the digit sum for each integer: <code>[1 + 8 = 9, 4 + 3 = 7, 3 + 4 = 7, 1 + 6 = 7] &rarr; [9, 7, 7, 7]</code></li>
 	<li>Sort the integers based on digit sum: <code>[16, 34, 43, 18]</code>. Swap <code>18</code> with <code>16</code>, and swap <code>43</code> with <code>34</code> to obtain the sorted order.</li>
-	<li>Thus, the minimum number of swaps required to rearrange <code>nums</code> is 2.</li>
+	<li>Thus, the minimum number of swaps required to rearrange <code>nums</code> is 2</li>
 </ul>
 </div>
 
